@@ -1,3 +1,4 @@
+import { useInViewport } from "../hooks/useInViewport";
 import { getYouTubeEmbedUrl } from "../utils/getYouTubeEmbedUrl";
 
 const PlayIcon = () => (
@@ -7,24 +8,31 @@ const PlayIcon = () => (
 );
 
 export default function VideoEmbed({ work }) {
+  const { ref, isNear } = useInViewport({ rootMargin: "1200px" });
   const embedUrl = getYouTubeEmbedUrl(work.link);
 
   if (embedUrl) {
     return (
-      <iframe
-        src={embedUrl}
-        title={work.title}
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowFullScreen
-        loading="lazy"
-        style={{
-          position: "absolute",
-          inset: 0,
-          width: "100%",
-          height: "100%",
-          border: "none",
-        }}
-      />
+      <div
+        ref={ref}
+        style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }}
+      >
+        {isNear && (
+          <iframe
+            src={embedUrl}
+            title={work.title}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+            style={{
+              position: "absolute",
+              inset: 0,
+              width: "100%",
+              height: "100%",
+              border: "none",
+            }}
+          />
+        )}
+      </div>
     );
   }
 

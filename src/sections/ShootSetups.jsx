@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { motion, useInView } from "motion/react";
 import { setupData } from "../data/setupsData";
 import { getYouTubeEmbedUrl } from "../utils/getYouTubeEmbedUrl";
+import { useInViewport } from "../hooks/useInViewport";
 
 const reveal = {
   hidden: { opacity: 0, y: 30 },
@@ -9,26 +10,28 @@ const reveal = {
 };
 
 function SetupCard({ setup }) {
+  const { ref, isNear } = useInViewport({ rootMargin: "1200px" });
   const embedUrl = getYouTubeEmbedUrl(setup.link);
   const orientation = setup.type === "wide" ? "horizontal" : "vertical";
 
   return (
-    <div className={`setup-card ${orientation} ${setup.gradClass}`}>
+    <div ref={ref} className={`setup-card ${orientation} ${setup.gradClass}`}>
       {embedUrl ? (
-        <iframe
-          src={embedUrl}
-          title={setup.title}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowFullScreen
-          loading="lazy"
-          style={{
-            position: "absolute",
-            inset: 0,
-            width: "100%",
-            height: "100%",
-            border: "none",
-          }}
-        />
+        isNear && (
+          <iframe
+            src={embedUrl}
+            title={setup.title}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+            style={{
+              position: "absolute",
+              inset: 0,
+              width: "100%",
+              height: "100%",
+              border: "none",
+            }}
+          />
+        )
       ) : (
         <div className="caption-wrap">
           <div className="caption-title">{setup.title}</div>

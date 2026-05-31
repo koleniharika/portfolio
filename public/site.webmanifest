@@ -1,0 +1,35 @@
+{
+  "name": "Niharika Kole | UGC Creator & Video Editor India",
+  "short_name": "Niharika Kole",
+  "description": "Portfolio of Niharika Kole — UGC creator and freelance video editor from India. 2,000+ videos, 20M+ views, 250+ brands worldwide.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#f4f1ea",
+  "lang": "en-IN",
+  "scope": "/",
+  "orientation": "portrait-primary",
+  "categories": ["portfolio", "business", "entertainment"],
+  "icons": [
+    {
+      "src": "/favicon/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/og-image.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "label": "Niharika Kole Portfolio"
+    }
+  ]
+}

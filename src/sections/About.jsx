@@ -8,7 +8,7 @@ const reveal = {
 
 export default function About() {
   return (
-    <section id="about">
+    <section id="about" aria-label="About Niharika Kole — UGC Creator and Video Editor">
       <div className="container">
         <div className="about-grid">
           <motion.div
@@ -20,7 +20,11 @@ export default function About() {
           >
             <img
               src={aboutData.profileImage}
-              alt="NK"
+              alt="Niharika Kole — UGC Creator and Freelance Video Editor from India"
+              width="800"
+              height="800"
+    
+              decoding="async"
               onError={(e) => { e.currentTarget.style.display = "none"; }}
             />
           </motion.div>

@@ -13,13 +13,13 @@
  */
 
 export const outfits = [
-  { gradClass: "of-1",  label: "Look 01 · Black Party Dress",   src: "/images/one.png" },
-  { gradClass: "of-2",  label: "Look 02 · Purple Casual Wear",  src: "/images/two.png" },
-  { gradClass: "of-3",  label: "Look 03 · Formal Office Blazer",      src: "/images/three.png" },
-  { gradClass: "of-4",  label: "Look 04 · Pink Floral Top",  src: "/images/four.png" },
-  { gradClass: "of-5",  label: "Look 05 · Red Sleeveless Top",   src: "/images/five.png" },
-  { gradClass: "of-6",  label: "Look 06 · Yellow Crop Top",  src: "/images/six.png" },
-  { gradClass: "of-7",  label: "Look 07 · White Spaghetti Top",    src: "/images/seven.png" },
+  { gradClass: "of-1",  label: "Look 01 · Black Party Dress",   src: "/images/one.webp" },
+  { gradClass: "of-2",  label: "Look 02 · Purple Casual Wear",  src: "/images/two.webp" },
+  { gradClass: "of-3",  label: "Look 03 · Formal Office Blazer",      src: "/images/three.webp" },
+  { gradClass: "of-4",  label: "Look 04 · Pink Floral Top",  src: "/images/four.webp" },
+  { gradClass: "of-5",  label: "Look 05 · Red Sleeveless Top",   src: "/images/five.webp" },
+  { gradClass: "of-6",  label: "Look 06 · Yellow Crop Top",  src: "/images/six.webp" },
+  { gradClass: "of-7",  label: "Look 07 · White Spaghetti Top",    src: "/images/seven.webp" },
 
 ];
 

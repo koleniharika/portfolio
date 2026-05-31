@@ -1,0 +1,19 @@
+/* TEAM */
+Creator & Content Director: Niharika Kole
+Location: India
+Email: niharika.kole@gmail.com
+Portfolio: https://www.niharikakole.studio
+Instagram: https://www.instagram.com/niharikakole/
+YouTube: https://www.youtube.com/@niharikakole
+LinkedIn: https://www.linkedin.com/in/niharikakole/
+
+/* SITE */
+Last update: 2026-05-31
+Language: English
+Doctype: HTML5
+Framework: React 18 + Vite 5
+Styling: Tailwind CSS
+Animations: Motion (Framer Motion)
+
+/* STANDARDS */
+Built with semantic HTML, accessibility best practices, and mobile-first design.

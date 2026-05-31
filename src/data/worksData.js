@@ -128,11 +128,27 @@ export const worksData = [
     title: "Short 14",
     category: "App Walkthrough",
     gradClass: "grad-6",
-    link: "  https://youtube.com/shorts/9MCYL9OfYJg?si=x_3v8TFrQSHHmHNT",
+    link: "https://youtube.com/shorts/9MCYL9OfYJg?si=x_3v8TFrQSHHmHNT",
+  },
+   {
+    id: 15,
+    type: "short",
+    title: "Short 14",
+    category: "Podcast",
+    gradClass: "grad-6",
+    link: "https://youtube.com/shorts/NXJZdtYTzw4?si=wORSzDTcZf7difSX",
+  },
+   {
+    id: 16,
+    type: "short",
+    title: "Short 14",
+    category: "Podcast",
+    gradClass: "grad-6",
+    link: "https://youtube.com/shorts/Yzuwnki4FaA?si=1gSX8zj_R6g-nZav",
   },
 
 {
-    id: 15,
+    id: 17,
     type: "wide",
     title: "Video 1",
     category: "VSL",
@@ -140,7 +156,7 @@ export const worksData = [
     link: "https://youtu.be/I7th5BarSjI?si=vCm0OccKSjQCeE6i",
   },
   {
-    id: 16,
+    id: 18,
     type: "wide",
     title: "Video 2",
     category: "VSL",

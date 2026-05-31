@@ -1,0 +1,98 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# robots.txt — niharikakole.studio
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Default: allow all crawlers ───────────────────────────────────────────────
+User-agent: *
+Allow: /
+
+# ── Google Search ─────────────────────────────────────────────────────────────
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+# ── Google AI (AI Overviews / Gemini) ─────────────────────────────────────────
+User-agent: Google-Extended
+Allow: /
+
+# ── OpenAI / ChatGPT ──────────────────────────────────────────────────────────
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# ── Anthropic / Claude ────────────────────────────────────────────────────────
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# ── Perplexity ────────────────────────────────────────────────────────────────
+User-agent: PerplexityBot
+Allow: /
+
+# ── Apple / Siri ──────────────────────────────────────────────────────────────
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# ── Meta / Facebook ───────────────────────────────────────────────────────────
+User-agent: FacebookBot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+# ── Bing / Microsoft Copilot ──────────────────────────────────────────────────
+User-agent: bingbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+# ── Other AI & research crawlers ──────────────────────────────────────────────
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+# ── Social media preview crawlers ─────────────────────────────────────────────
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+# ── Sitemap ───────────────────────────────────────────────────────────────────
+Sitemap: https://www.niharikakole.studio/sitemap.xml

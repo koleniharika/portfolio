@@ -8,7 +8,7 @@ const reveal = {
 
 export default function Contact() {
   return (
-    <section className="contact" id="contact">
+    <section className="contact" id="contact" aria-label="Contact Niharika Kole">
       <div className="container">
         <motion.div
           variants={reveal}
@@ -20,7 +20,7 @@ export default function Contact() {
             Let's make<br />
             something <em>good.</em>
           </h2>
-          <a href={`mailto:${contactData.email}`} className="email">
+          <a href={`mailto:${contactData.email}`} className="email" aria-label={`Email Niharika Kole at ${contactData.email}`}>
             {contactData.email}
           </a>
           <div className="socials">
@@ -30,7 +30,8 @@ export default function Contact() {
                       key={s.label}
                       href={s.link}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="noopener noreferrer me"
+                      aria-label={`Niharika Kole on ${s.label.replace(' ↗', '')}`}
                   >
                     {s.label}
                   </a>

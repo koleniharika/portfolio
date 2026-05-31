@@ -35,7 +35,7 @@ function StatItem({ target, suffix, label }) {
 
 export default function Hero() {
   return (
-    <header className="hero">
+    <header className="hero" aria-label="Niharika Kole — UGC Creator and Freelance Video Editor India">
       <div className="container">
 
         {/*
@@ -70,7 +70,7 @@ export default function Hero() {
             transition={{ delay: 0.25, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           >
             <iframe
-                src="https://www.youtube.com/embed/otGBH60a2iY?autoplay=1&controls=1&playsinline=1&rel=0&loop=1&playlist=otGBH60a2iY"
+                src="https://www.youtube.com/embed/otGBH60a2iY?autoplay=1&mute=1&controls=1&playsinline=1&rel=0&loop=1&playlist=otGBH60a2iY"
                 title="Niharika Kole — Showreel"
               allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
@@ -96,7 +96,7 @@ export default function Hero() {
               I'm a content creator and visual storyteller based in India, building UGC,
               short-form video and brand campaigns for founders and growing brands worldwide.
             </p>
-            <a href="#work" className="hero-cta">
+            <a href="#work" className="hero-cta" aria-label="See Niharika Kole's selected work">
               See selected work
               <svg width="20" height="12" viewBox="0 0 20 12" fill="none">
                 <path d="M1 6h18m0 0L14 1m5 5l-5 5" stroke="currentColor" strokeWidth="1.5" />

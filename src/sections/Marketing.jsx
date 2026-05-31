@@ -7,8 +7,10 @@ export default function Marketing() {
       {/* Poster — object-contain so the full image is visible, black fills the rest */}
       <img
         src="/marketing/marketing.jpeg"
-        alt="Niharika's Marketing Portfolio"
+        alt="Niharika Kole — UGC Creator and Video Editor portfolio showcase"
         className="absolute inset-0 w-full h-full object-contain object-center"
+        fetchPriority="high"
+        decoding="async"
       />
 
       {/* Bottom fade so scroll text stays legible */}
